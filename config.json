@@ -1,0 +1,72 @@
+{
+    "smtp": {
+        "server": "mail.metalink.net",
+        "port": 587,
+        "username": "mail.metalink.net",
+        "password": "roo%Suo6",
+        "use_tls": true,
+        "use_ssl": false,
+        "timeout": 30,
+        "pool_size": 5
+    },
+    "email": {
+        "from_email": "mail.metalink.net",
+        "from_name": "mail.metalink.net",
+        "reply_to": "mail.metalink.net",
+        "bcc": null,
+        "track_opens": true,
+        "track_clicks": true
+    },
+    "campaign": {
+        "rate_limit": 500,
+        "rate_limit_per_hour": 500,
+        "rate_limit_per_day": 5000,
+        "max_emails_per_batch": 1000,
+        "delay_between_batches": 1,
+        "parallel_workers": 50,
+        "dry_run": false,
+        "batch_size": 1000,
+        "retry_attempts": 3,
+        "retry_delay": 60
+    },
+    "database": {
+        "mongodb_uri": "mongodb://localhost:27017/",
+        "redis_url": "redis://localhost:6379/0",
+        "postgres_uri": "postgresql://user:pass@localhost/mailerx"
+    },
+    "storage": {
+        "s3_bucket": "mailerx-prod",
+        "s3_region": "us-east-1",
+        "azure_connection_string": "",
+        "gcs_bucket": "",
+        "minio_endpoint": ""
+    },
+    "monitoring": {
+        "sentry_dsn": "",
+        "prometheus_enabled": false,
+        "log_level": "INFO",
+        "log_retention_days": 30
+    },
+    "security": {
+        "secret_key": "",
+        "jwt_secret_key": "",
+        "encryption_key": "",
+        "session_timeout_hours": 2,
+        "cors_origins": [
+            "http://localhost:3000",
+            "http://localhost:5000"
+        ]
+    },
+    "templates": {
+        "default": "templates/default.html",
+        "promotion": "templates/promotion.html",
+        "newsletter": "templates/newsletter.html",
+        "welcome": "templates/welcome.html",
+        "abandoned_cart": "templates/abandoned_cart.html"
+    },
+    "webhooks": {
+        "smtp_webhook_url": "https://yourdomain.com/api/v1/webhooks/smtp",
+        "delivery_webhook_url": "",
+        "bounce_webhook_url": ""
+    }
+}
